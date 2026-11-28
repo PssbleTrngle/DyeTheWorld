@@ -26,6 +26,7 @@ upload {
             optional("openblocks-elevator")
             optional("windsweptmod")
             optional("alexs-caves-unofficial-port")
+            optional("vista")
         }
     }
 
@@ -34,6 +35,7 @@ upload {
             optional("chalk-mod")
             optional("windswept")
             optional("alexs-caves-(unofficial-port)")
+            optional("vista_tv")
         }
 
         syncBodyFromReadme()
@@ -70,7 +72,6 @@ upload {
             optional("labels")
             optional("jadens-nether-expansion")
             optional("artsandcrafts")
-            optional("vista_tv")
             optional("create-dyeable-chains")
         }
     }
