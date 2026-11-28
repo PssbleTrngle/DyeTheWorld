@@ -9,6 +9,7 @@ import org.gradle.kotlin.dsl.configure
 
 plugins {
     id("conventions")
+    id("templates")
 }
 
 modifyReleaseMetadata {
@@ -47,8 +48,6 @@ sourceSets.main {
         }
 
         templateSets.configureEach {
-            property("module", project.name)
-            property("moduleName", project.name.camelCase())
             properties.put("compatMods", provider {
                 compat.modProperties()
             })
