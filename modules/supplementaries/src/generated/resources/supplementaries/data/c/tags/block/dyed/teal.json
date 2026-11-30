@@ -2,6 +2,10 @@
   "values": [
     "supplementaries:bunting_teal",
     "supplementaries:bunting_wall_teal",
-    "supplementaries:awning_teal"
+    "supplementaries:awning_teal",
+    "supplementaries:present_teal",
+    "supplementaries:trapped_present_teal",
+    "supplementaries:flag_teal",
+    "supplementaries:candle_holder_teal"
   ]
 }

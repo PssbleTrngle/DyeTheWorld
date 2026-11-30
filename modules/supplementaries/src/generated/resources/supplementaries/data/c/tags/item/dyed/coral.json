@@ -1,6 +1,10 @@
 {
   "values": [
     "supplementaries:bunting_coral",
-    "supplementaries:awning_coral"
+    "supplementaries:awning_coral",
+    "supplementaries:present_coral",
+    "supplementaries:trapped_present_coral",
+    "supplementaries:flag_coral",
+    "supplementaries:candle_holder_coral"
   ]
 }

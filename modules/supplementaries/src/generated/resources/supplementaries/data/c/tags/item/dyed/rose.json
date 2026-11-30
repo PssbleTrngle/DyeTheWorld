@@ -1,6 +1,10 @@
 {
   "values": [
     "supplementaries:bunting_rose",
-    "supplementaries:awning_rose"
+    "supplementaries:awning_rose",
+    "supplementaries:present_rose",
+    "supplementaries:trapped_present_rose",
+    "supplementaries:flag_rose",
+    "supplementaries:candle_holder_rose"
   ]
 }

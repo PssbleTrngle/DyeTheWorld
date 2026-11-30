@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_olive_candle": {
+      "conditions": {
+        "items": [
+          {
+            "items": "dye_depot:olive_candle"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "supplementaries:candle_holder_olive"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_olive_candle"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "supplementaries:candle_holder_olive"
+    ]
+  }
+}

@@ -2,6 +2,10 @@
   "values": [
     "supplementaries:bunting_indigo",
     "supplementaries:bunting_wall_indigo",
-    "supplementaries:awning_indigo"
+    "supplementaries:awning_indigo",
+    "supplementaries:present_indigo",
+    "supplementaries:trapped_present_indigo",
+    "supplementaries:flag_indigo",
+    "supplementaries:candle_holder_indigo"
   ]
 }

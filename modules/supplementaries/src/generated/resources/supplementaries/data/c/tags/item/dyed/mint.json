@@ -1,6 +1,10 @@
 {
   "values": [
     "supplementaries:bunting_mint",
-    "supplementaries:awning_mint"
+    "supplementaries:awning_mint",
+    "supplementaries:present_mint",
+    "supplementaries:trapped_present_mint",
+    "supplementaries:flag_mint",
+    "supplementaries:candle_holder_mint"
   ]
 }

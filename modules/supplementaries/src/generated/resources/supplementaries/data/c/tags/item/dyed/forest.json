@@ -1,6 +1,10 @@
 {
   "values": [
     "supplementaries:bunting_forest",
-    "supplementaries:awning_forest"
+    "supplementaries:awning_forest",
+    "supplementaries:present_forest",
+    "supplementaries:trapped_present_forest",
+    "supplementaries:flag_forest",
+    "supplementaries:candle_holder_forest"
   ]
 }

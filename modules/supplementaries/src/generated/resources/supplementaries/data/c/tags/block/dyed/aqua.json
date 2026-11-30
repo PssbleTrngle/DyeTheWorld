@@ -2,6 +2,10 @@
   "values": [
     "supplementaries:bunting_aqua",
     "supplementaries:bunting_wall_aqua",
-    "supplementaries:awning_aqua"
+    "supplementaries:awning_aqua",
+    "supplementaries:present_aqua",
+    "supplementaries:trapped_present_aqua",
+    "supplementaries:flag_aqua",
+    "supplementaries:candle_holder_aqua"
   ]
 }

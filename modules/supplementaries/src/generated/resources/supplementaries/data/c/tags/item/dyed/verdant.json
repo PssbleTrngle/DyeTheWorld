@@ -1,6 +1,10 @@
 {
   "values": [
     "supplementaries:bunting_verdant",
-    "supplementaries:awning_verdant"
+    "supplementaries:awning_verdant",
+    "supplementaries:present_verdant",
+    "supplementaries:trapped_present_verdant",
+    "supplementaries:flag_verdant",
+    "supplementaries:candle_holder_verdant"
   ]
 }

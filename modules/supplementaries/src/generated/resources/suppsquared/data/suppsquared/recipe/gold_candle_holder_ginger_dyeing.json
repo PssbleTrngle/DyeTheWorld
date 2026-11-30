@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "tag": "c:dyes/ginger"
+    },
+    {
+      "item": "suppsquared:gold_candle_holder"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "suppsquared:gold_candle_holder_ginger"
+  }
+}

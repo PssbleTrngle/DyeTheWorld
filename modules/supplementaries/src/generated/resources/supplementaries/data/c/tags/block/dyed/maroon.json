@@ -2,6 +2,10 @@
   "values": [
     "supplementaries:bunting_maroon",
     "supplementaries:bunting_wall_maroon",
-    "supplementaries:awning_maroon"
+    "supplementaries:awning_maroon",
+    "supplementaries:present_maroon",
+    "supplementaries:trapped_present_maroon",
+    "supplementaries:flag_maroon",
+    "supplementaries:candle_holder_maroon"
   ]
 }

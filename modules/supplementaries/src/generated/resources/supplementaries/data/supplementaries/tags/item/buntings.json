@@ -1,20 +1,20 @@
 {
   "values": [
-    "supplementaries:bunting_amber",
-    "supplementaries:bunting_aqua",
-    "supplementaries:bunting_beige",
+    "supplementaries:bunting_maroon",
+    "supplementaries:bunting_rose",
     "supplementaries:bunting_coral",
+    "supplementaries:bunting_indigo",
+    "supplementaries:bunting_navy",
+    "supplementaries:bunting_slate",
+    "supplementaries:bunting_olive",
+    "supplementaries:bunting_amber",
+    "supplementaries:bunting_beige",
+    "supplementaries:bunting_teal",
+    "supplementaries:bunting_mint",
+    "supplementaries:bunting_aqua",
+    "supplementaries:bunting_verdant",
     "supplementaries:bunting_forest",
     "supplementaries:bunting_ginger",
-    "supplementaries:bunting_indigo",
-    "supplementaries:bunting_maroon",
-    "supplementaries:bunting_mint",
-    "supplementaries:bunting_navy",
-    "supplementaries:bunting_olive",
-    "supplementaries:bunting_rose",
-    "supplementaries:bunting_slate",
-    "supplementaries:bunting_tan",
-    "supplementaries:bunting_teal",
-    "supplementaries:bunting_verdant"
+    "supplementaries:bunting_tan"
   ]
 }

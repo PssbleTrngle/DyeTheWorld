@@ -2,6 +2,10 @@
   "values": [
     "supplementaries:bunting_slate",
     "supplementaries:bunting_wall_slate",
-    "supplementaries:awning_slate"
+    "supplementaries:awning_slate",
+    "supplementaries:present_slate",
+    "supplementaries:trapped_present_slate",
+    "supplementaries:flag_slate",
+    "supplementaries:candle_holder_slate"
   ]
 }

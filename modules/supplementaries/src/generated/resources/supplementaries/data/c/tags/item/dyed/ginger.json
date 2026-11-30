@@ -1,6 +1,10 @@
 {
   "values": [
     "supplementaries:bunting_ginger",
-    "supplementaries:awning_ginger"
+    "supplementaries:awning_ginger",
+    "supplementaries:present_ginger",
+    "supplementaries:trapped_present_ginger",
+    "supplementaries:flag_ginger",
+    "supplementaries:candle_holder_ginger"
   ]
 }

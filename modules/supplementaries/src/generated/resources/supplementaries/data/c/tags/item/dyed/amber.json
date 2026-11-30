@@ -1,6 +1,10 @@
 {
   "values": [
     "supplementaries:bunting_amber",
-    "supplementaries:awning_amber"
+    "supplementaries:awning_amber",
+    "supplementaries:present_amber",
+    "supplementaries:trapped_present_amber",
+    "supplementaries:flag_amber",
+    "supplementaries:candle_holder_amber"
   ]
 }

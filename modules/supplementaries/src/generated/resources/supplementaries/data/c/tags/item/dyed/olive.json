@@ -1,6 +1,10 @@
 {
   "values": [
     "supplementaries:bunting_olive",
-    "supplementaries:awning_olive"
+    "supplementaries:awning_olive",
+    "supplementaries:present_olive",
+    "supplementaries:trapped_present_olive",
+    "supplementaries:flag_olive",
+    "supplementaries:candle_holder_olive"
   ]
 }

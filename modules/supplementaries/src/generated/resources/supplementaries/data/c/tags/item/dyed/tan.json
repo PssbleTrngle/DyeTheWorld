@@ -1,6 +1,10 @@
 {
   "values": [
     "supplementaries:bunting_tan",
-    "supplementaries:awning_tan"
+    "supplementaries:awning_tan",
+    "supplementaries:present_tan",
+    "supplementaries:trapped_present_tan",
+    "supplementaries:flag_tan",
+    "supplementaries:candle_holder_tan"
   ]
 }
