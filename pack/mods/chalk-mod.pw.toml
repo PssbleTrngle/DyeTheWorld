@@ -1,13 +1,13 @@
 name = "Chalk"
-filename = "chalk-neoforge-1.21.1-2.0.0.jar"
+filename = "chalk-neoforge-1.21.1-2.0.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/YWGP4Y1d/versions/6wIT2tDt/chalk-neoforge-1.21.1-2.0.0.jar"
+url = "https://cdn.modrinth.com/data/YWGP4Y1d/versions/KaChwzyu/chalk-neoforge-1.21.1-2.0.4.jar"
 hash-format = "sha512"
-hash = "c6c64e83e70d8e1fd767642e4c6f4010b664db5da657cc8a39b36c6c4f34214543ea8ba8c994cb5fac93b9129c1f7a3ca6f16687def61f0143394cd348c73392"
+hash = "3c0041c53f0031c057474631cb8ee30153d5c800f30fae1843a7ffb7bbcb74b18a805be95281e7096a92f1910cc8f7826a16023baa7afbda87c803ca423b7cf4"
 
 [update]
 [update.modrinth]
 mod-id = "YWGP4Y1d"
-version = "6wIT2tDt"
+version = "KaChwzyu"

@@ -81,6 +81,17 @@ fun <T : Block, P> BlockBuilder<T, P>.glowLightsBlockstate() =
         provider.simpleBlock(context.get(), model)
     }
 
+fun <T : Block, P> BlockBuilder<T, P>.wallGlowLightsBlockstate() =
+    blockstate { context, provider ->
+        val model =
+            provider
+                .models()
+                .getBuilder(context.name)
+                .parent(provider.models().getExistingFile(SNOWY_SPIRIT.createId("block/template_wall_lights")))
+                .texture("lights", context.texture)
+        provider.simpleBlock(context.get(), model)
+    }
+
 fun <T : Item, P> ItemBuilder<T, P>.glowLightsRecipe() =
     recipe { context, provider ->
         ShapelessRecipeBuilder

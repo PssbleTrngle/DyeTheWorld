@@ -5,6 +5,7 @@ plugins {
 
 compat.default {
     id = "snowyspirit"
+    versionRange = "[1.21.1-3.2.0,)"
     dataOnly()
 }
 
