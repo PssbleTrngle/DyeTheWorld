@@ -38,6 +38,7 @@ object DyedTags {
 
     object Materials {
         val IRON = ITEMS.material("iron")
+        val GOLD = ITEMS.material("gold")
         val BRASS = ITEMS.material("brass")
     }
 }

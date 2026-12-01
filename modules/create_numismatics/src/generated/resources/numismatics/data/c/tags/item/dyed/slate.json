@@ -1,6 +1,7 @@
 {
   "values": [
     "numismatics:slate_card",
-    "numismatics:slate_id_card"
+    "numismatics:slate_id_card",
+    "numismatics:slate_authorized_card"
   ]
 }

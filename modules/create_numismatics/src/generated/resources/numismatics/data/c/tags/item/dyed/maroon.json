@@ -1,6 +1,7 @@
 {
   "values": [
     "numismatics:maroon_card",
-    "numismatics:maroon_id_card"
+    "numismatics:maroon_id_card",
+    "numismatics:maroon_authorized_card"
   ]
 }

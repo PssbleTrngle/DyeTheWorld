@@ -17,7 +17,11 @@ import net.minecraft.resources.ResourceKey
 import net.minecraft.world.item.Items
 
 object DyedCreateNumismatics {
-    private val TAB = ResourceKey.create(Registries.CREATIVE_MODE_TAB, CREATE_NUMISMATICS.createId("main"))
+    init {
+        REGISTRATE.defaultCreativeTab(
+            ResourceKey.create(Registries.CREATIVE_MODE_TAB, CREATE_NUMISMATICS.createId("main")),
+        )
+    }
 
     val CARDS =
         REGISTRATE.dyed { dye ->
@@ -25,7 +29,6 @@ object DyedCreateNumismatics {
                 .item()
                 .lang("${dye.translation} Card")
                 .germanLang("${dye.germanTranslation(Genus.F)} Karte")
-                .tab(TAB)
                 .recipe { context, provider ->
                     ShapedRecipeBuilder
                         .shaped(RecipeCategory.MISC, context.get())
@@ -44,7 +47,6 @@ object DyedCreateNumismatics {
                 .item()
                 .lang("${dye.translation} ID Card")
                 .germanLang("${dye.germanTranslation(Genus.M)} Ausweis")
-                .tab(TAB)
                 .recipe { context, provider ->
                     ShapedRecipeBuilder
                         .shaped(RecipeCategory.MISC, context.get())
@@ -57,6 +59,23 @@ object DyedCreateNumismatics {
                         .define('B', DyedTags.Materials.BRASS.nugget)
                         .save(provider)
                 }.tag(NumismaticsTags.AllItemTags.ID_CARDS.tag)
+                .register()
+        }
+
+    val AUTHORIZED_CARDS =
+        REGISTRATE.dyed { dye ->
+            `object`("${dye}_authorized_card")
+                .item()
+                .lang("${dye.translation} Authorized Card")
+                .recipe { context, provider ->
+                    ShapedRecipeBuilder
+                        .shaped(RecipeCategory.MISC, context.get())
+                        .pattern("@SD")
+                        .defineUnlocking('@', AllItems.PRECISION_MECHANISM)
+                        .define('S', DyedTags.Materials.GOLD.plate)
+                        .define('D', dye.tag)
+                        .save(provider)
+                }.tag(NumismaticsTags.AllItemTags.AUTHORIZED_CARDS.tag)
                 .register()
         }
 }

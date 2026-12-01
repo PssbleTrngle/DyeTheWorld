@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "@": {
+      "item": "create:precision_mechanism"
+    },
+    "D": {
+      "tag": "c:dyes/slate"
+    },
+    "S": {
+      "tag": "c:plates/gold"
+    }
+  },
+  "pattern": [
+    "@SD"
+  ],
+  "result": {
+    "count": 1,
+    "id": "numismatics:slate_authorized_card"
+  }
+}

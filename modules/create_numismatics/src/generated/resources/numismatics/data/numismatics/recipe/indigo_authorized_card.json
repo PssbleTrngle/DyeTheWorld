@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "@": {
+      "item": "create:precision_mechanism"
+    },
+    "D": {
+      "tag": "c:dyes/indigo"
+    },
+    "S": {
+      "tag": "c:plates/gold"
+    }
+  },
+  "pattern": [
+    "@SD"
+  ],
+  "result": {
+    "count": 1,
+    "id": "numismatics:indigo_authorized_card"
+  }
+}

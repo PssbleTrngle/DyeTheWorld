@@ -1,6 +1,7 @@
 {
   "values": [
     "numismatics:verdant_card",
-    "numismatics:verdant_id_card"
+    "numismatics:verdant_id_card",
+    "numismatics:verdant_authorized_card"
   ]
 }

@@ -1,6 +1,7 @@
 {
   "values": [
     "numismatics:olive_card",
-    "numismatics:olive_id_card"
+    "numismatics:olive_id_card",
+    "numismatics:olive_authorized_card"
   ]
 }

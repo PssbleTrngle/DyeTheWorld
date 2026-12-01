@@ -1,6 +1,7 @@
 {
   "values": [
     "numismatics:coral_card",
-    "numismatics:coral_id_card"
+    "numismatics:coral_id_card",
+    "numismatics:coral_authorized_card"
   ]
 }

@@ -1,6 +1,7 @@
 {
   "values": [
     "numismatics:ginger_card",
-    "numismatics:ginger_id_card"
+    "numismatics:ginger_id_card",
+    "numismatics:ginger_authorized_card"
   ]
 }
