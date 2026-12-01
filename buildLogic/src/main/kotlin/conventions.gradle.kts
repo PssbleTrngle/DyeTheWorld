@@ -48,6 +48,12 @@ repositories {
             includeGroupAndSubgroups("dev.simulated_team")
         }
     }
+    maven {
+        url = uri("https://maven.ithundxr.dev/snapshots")
+        content {
+            includeGroupAndSubgroups("dev.ithundxr")
+        }
+    }
 }
 
 upload.maven {

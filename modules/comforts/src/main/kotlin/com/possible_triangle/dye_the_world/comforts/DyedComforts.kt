@@ -33,6 +33,7 @@ object DyedComforts {
                 .withItem {
                     tag(ComfortsTags.Items.SLEEPING_BAGS)
                     sleepingBagRecipe()
+                    defaultModel()
                 }.clothTransforms()
                 .register()
         }
@@ -47,6 +48,7 @@ object DyedComforts {
                 .withItem {
                     tag(ComfortsTags.Items.HAMMOCKS)
                     hammockRecipe()
+                    defaultModel()
                 }.clothTransforms()
                 .register()
         }
@@ -70,10 +72,6 @@ private fun <T : BaseComfortsBlock, P> BlockBuilder<T, P>.clothTransforms() =
 
             t.add(b, LootTable.lootTable().withPool(pool))
         }
-
-        withItem {
-            defaultModel()
-        }
     }
 
 private fun <T : Item, P> ItemBuilder<T, P>.hammockRecipe() =
@@ -81,9 +79,9 @@ private fun <T : Item, P> ItemBuilder<T, P>.hammockRecipe() =
         val wool = dye.blockOf("wool")
         ShapedRecipeBuilder
             .shaped(RecipeCategory.BUILDING_BLOCKS, context.get())
-            .pattern("S/S")
+            .pattern(" / ")
             .pattern("S#S")
-            .pattern("S/S")
+            .pattern(" / ")
             .define('S', Items.STRING)
             .define('/', Items.STICK)
             .define('#', wool)
@@ -101,7 +99,9 @@ private fun <T : Item, P> ItemBuilder<T, P>.sleepingBagRecipe() =
         val wool = dye.blockOf("wool")
         ShapedRecipeBuilder
             .shaped(RecipeCategory.BUILDING_BLOCKS, context.get())
-            .pattern("###")
+            .pattern("#")
+            .pattern("#")
+            .pattern("#")
             .define('#', wool)
             .unlockedBy("has_wool", RegistrateRecipeProvider.has(wool))
             .group("comforts:hammocks")

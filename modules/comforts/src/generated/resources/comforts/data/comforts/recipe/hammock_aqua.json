@@ -14,9 +14,9 @@
     }
   },
   "pattern": [
-    "S/S",
+    " / ",
     "S#S",
-    "S/S"
+    " / "
   ],
   "result": {
     "count": 1,

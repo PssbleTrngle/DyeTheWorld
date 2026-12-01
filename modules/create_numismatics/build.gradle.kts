@@ -10,5 +10,5 @@ compat.default {
 
 dependencies {
     api(project(":create"))
-    api(pack.modrinth.numismatics)
+    api(libs.create.numismatics) { isTransitive = false }
 }
